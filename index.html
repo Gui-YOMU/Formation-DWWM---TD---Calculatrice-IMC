@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/styles/style.css">
+    <title>Calculatrice IMC</title>
+</head>
+
+<body>
+    <header>
+        <h1>Calculatrice IMC</h1>
+    </header>
+    <main>
+        <form>
+            <div class="form-container">
+                <div class="input-container">
+                    <label for="height">Entrez votre taille (en cm) : </label>
+                    <input type="number" placeholder="Ex: 160" min="40" max="300" id="height">
+                </div>
+                <div class="input-container">
+                    <label for="weight">Entrez votre poids (en kg): </label>
+                    <input type="number" placeholder="Ex: 60" min="0" max="300" id="weight">
+                </div>
+            </div>
+            <div class="button-container">
+                <button type="button" onclick=calculIMC()>Résultat</button>
+            </div>
+        </form>
+        <p id="result"></p>
+        <p id="comment"></p>
+        <p id="advice"></p>
+        <div id="blueFace" class="image-container">
+            <img src="./assets/images/blue.png" alt="result">
+        </div>
+        <div id="greenFace" class="image-container">
+            <img src="./assets/images/green.png" alt="result">
+        </div>
+        <div id="yellowFace" class="image-container">
+            <img src="./assets/images/yellow.webp" alt="result">
+        </div>
+        <div id="orangeFace" class="image-container">
+            <img src="./assets/images/orange.png" alt="result">
+        </div>
+        <div id="redFace" class="image-container">
+            <img src="./assets/images/red.png" alt="result">
+        </div>
+    </main>
+
+    <script src="./assets/scripts/script.js"></script>
+</body>
+
+</html>
